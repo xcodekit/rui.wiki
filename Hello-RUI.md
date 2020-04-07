@@ -1,1 +1,1 @@
-Welcome to the rui wiki!
+Welcome to the rui wiki!![](logo.png)
